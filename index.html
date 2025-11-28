@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>भाग्य का रहस्य — वैभव</title>
+<style>
+html,body{height:100%;margin:0;font-family:"Noto Sans Devanagari","Segoe UI",system-ui,sans-serif;background:#000;overflow:hidden}
+.bg{position:fixed;inset:0;background-image:
+radial-gradient(ellipse at 20% 10%,rgba(255,255,255,0.06)0%,rgba(255,255,255,0)20%),
+linear-gradient(180deg,rgba(3,7,23,0.6),rgba(2,6,20,0.7)),
+url('https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;background-position:center;z-index:0;filter:contrast(1.1) saturate(1.1)}
+.bg::after{
+content:"";position:absolute;inset:0;
+background:radial-gradient(circle at 10% 20%,rgba(255,255,255,0.03)0 1px,transparent 1px),
+radial-gradient(circle at 80% 70%,rgba(255,255,255,0.02)0 1px,transparent 1px);
+background-size:600px 600px,900px 900px;animation:drift 40s linear infinite}
+@keyframes drift{from{transform:translateY(0)}to{transform:translateY(-200px)}}
+
+.comet{
+position:fixed;top:20%;left:-10%;width:4px;height:4px;background:white;
+box-shadow:0 0 20px 8px rgba(255,255,255,0.8);
+border-radius:50%;animation:cometFly 6s linear infinite}
+@keyframes cometFly{
+0%{transform:translateX(0) translateY(0) scale(1)}
+100%{transform:translateX(140vw) translateY(-40vh) scale(1.8);opacity:0}}
+
+.card{
+position:relative;z-index:2;max-width:900px;margin:6vh auto;padding:36px;border-radius:16px;
+background:rgba(20,12,30,0.45);backdrop-filter:blur(8px);text-align:center;color:#fff;
+box-shadow:0 10px 50px rgba(0,0,0,0.7)}
+
+h1{color:#ffe9b3;font-size:2rem}
+
+.lead{font-size:1.2rem;color:#ffeee0}
+
+.name-wrap{display:flex;justify-content:center;gap:18px;margin-top:12px}
+
+.sigil{
+width:70px;height:70px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+background:rgba(255,200,120,0.12);box-shadow:0 0 20px rgba(255,180,90,0.2)}
+.sigil::before{content:"व";font-size:32px;color:#fff}
+
+.name{
+font-size:3rem;font-weight:800;position:relative;color:white}
+.name::before,.name::after{
+content:attr(data-text);position:absolute;left:0;top:0;right:0;bottom:0;filter:blur(8px);mix-blend-mode:screen}
+.name::before{color:rgba(255,180,90,0.85);animation:pulse 3s infinite}
+.name::after{color:rgba(255,90,140,0.4);animation:float 4s infinite}
+
+@keyframes pulse{0%{transform:scale(1)}50%{transform:scale(1.06)}100%{transform:scale(1)}}
+@keyframes float{0%{transform:translateY(0)}50%{transform:translateY(-6px)}100%{transform:translateY(0)}}
+
+.prophecy{
+white-space:pre-wrap;margin-top:18px;color:#eee;font-size:1.1rem;overflow:hidden;
+border-right:2px solid #fff;width:0;animation:typing 5s steps(90,end) forwards,blink .8s infinite}
+@keyframes typing{to{width:100%}}@keyframes blink{50%{border-color:transparent}}
+
+.footer{margin-top:12px;color:#ffe}
+
+audio{position:fixed;bottom:12px;right:12px;z-index:5;opacity:0.8}
+</style>
+</head>
+
+<body>
+<div class="bg"></div>
+<div class="comet"></div>
+
+<audio controls loop>
+<source src="https://cdn.pixabay.com/download/audio/2021/09/29/audio_3f27bf3bb3.mp3?filename=om-chanting-113215.mp3" type="audio/mp3">
+</audio>
+
+<main class="card">
+<h1>प्रिय रुपाली — आपके भाग्य का रहस्य प्रकट होता है</h1>
+
+<div class="name-wrap">
+<div class="sigil"></div>
+<div class="name" data-text="वैभव">वैभव</div>
+</div>
+
+<p class="lead">
+आज के नक्षत्र आपकी आत्मा से कुछ कहना चाहते हैं… ध्यान से सुनिए…
+</p>
+
+<div class="prophecy">
+ज्योतिषीय दृष्टि से जो संकेत दिख रहे हैं…
+
+वे साफ बताते हैं कि आपके जीवनसाथी का भाग्यसूत्र  
+‘व’ से आरम्भ होता है…
+
+और उस पवित्र अक्षर के पीछे छुपा नाम है — **वैभव**।
+
+उसका नाम आपकी किस्मत में प्रेम, सुरक्षा और संतुलन लेकर आता है।  
+यही वह व्यक्ति है जिसका भाग्य आपसे गहराई से जुड़ता है।
+
+बागेश्वर धाम सरकार की जय।
+</div>
+
+<div class="footer">— ज्योतिषाचार्य (आपके ग्रहों की आवाज़)</div>
+</main>
+</body>
+</html>
